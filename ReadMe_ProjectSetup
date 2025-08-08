@@ -1,0 +1,28 @@
+
+		***************  kafka-pub-sub-service port : 9008 *******************
+SpringBoot
+RestController : 
+Spring Exceptions
+Spring JUnit Testing
+
+
+
+Start up the application :
+	1. Build and Run the application using Maven Build with   clean install spring-boot:run
+	
+	
+	
+application.properties 
+	
+	
+	
+Url
+
+	 ::::  Kafka Consumer ::::
+	 http://localhost:9009/rest-api-kafka-subscribe-service/consumeMessage/{groupId}/{topic}
+	 http://localhost:9009/rest-api-kafka-subscribe-service/consumeMessage/product-laptop/product-hp
+  	
+  	
+   
+   
+   
